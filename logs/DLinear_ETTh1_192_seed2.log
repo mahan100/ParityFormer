@@ -1,0 +1,57 @@
+Using GPU
+Args in experiment:
+[1mBasic Config[0m
+  Task Name:          long_term_forecast  Is Training:        1                   
+  Model ID:           DLinear_ETTh1_192_seed2Model:              DLinear             
+
+[1mData Loader[0m
+  Data:               ETTh1               Root Path:          ../data/raw/ETTh1/  
+  Data Path:          ETTh1.csv           Features:           M                   
+  Target:             OT                  Freq:               h                   
+  Checkpoints:        ./checkpoints/      
+
+[1mForecasting Task[0m
+  Seq Len:            336                 Label Len:          336                 
+  Pred Len:           192                 Seasonal Patterns:  Monthly             
+  Inverse:            0                   
+
+[1mModel Parameters[0m
+  Top k:              5                   Num Kernels:        6                   
+  Enc In:             7                   Dec In:             7                   
+  C Out:              7                   d model:            512                 
+  n heads:            8                   e layers:           2                   
+  d layers:           1                   d FF:               2048                
+  Moving Avg:         25                  Factor:             1                   
+  Distil:             1                   Dropout:            0.1                 
+  Embed:              timeF               Activation:         gelu                
+
+[1mRun Parameters[0m
+  Num Workers:        10                  Itr:                1                   
+  Train Epochs:       30                  Batch Size:         4                   
+  Patience:           3                   Learning Rate:      0.0001              
+  Des:                DLinear_ETTh1_192_seed2Loss:               MSE                 
+  Lradj:              type1               Use Amp:            1                   
+
+[1mGPU[0m
+  Use GPU:            1                   GPU:                0                   
+  Use Multi GPU:      0                   Devices:            0,1,2,3             
+
+[1mDe-stationary Projector Params[0m
+  P Hidden Dims:      128, 128            P Hidden Layers:    2                   
+
+Use GPU: cuda:0
+Traceback (most recent call last):
+  File "/media/mehdi/D/Project/RubickAttention_SISO/./Time-Series-Library-main/run.py", line 205, in <module>
+    exp = Exp(args)  # set experiments
+          ^^^^^^^^^
+  File "/media/mehdi/D/Project/RubickAttention_SISO/Time-Series-Library-main/exp/exp_long_term_forecasting.py", line 20, in __init__
+    super(Exp_Long_Term_Forecast, self).__init__(args)
+  File "/media/mehdi/D/Project/RubickAttention_SISO/Time-Series-Library-main/exp/exp_basic.py", line 23, in __init__
+    self.model = self._build_model().to(self.device)
+                 ^^^^^^^^^^^^^^^^^^^
+  File "/media/mehdi/D/Project/RubickAttention_SISO/Time-Series-Library-main/exp/exp_long_term_forecasting.py", line 23, in _build_model
+    model = self.model_dict[self.args.model](self.args).float()
+            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/media/mehdi/D/Project/RubickAttention_SISO/Time-Series-Library-main/exp/exp_basic.py", line 92, in __getitem__
+    raise NotImplementedError(f"Model [{key}] not found in 'models' directory.")
+NotImplementedError: Model [DLinear] not found in 'models' directory.
