@@ -1,0 +1,274 @@
+{
+  "96": {
+    "0": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "1": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "2": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "3": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "4": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "5": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "6": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "7": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "8": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "9": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "10": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    }
+  },
+  "192": {
+    "0": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "1": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "2": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "3": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "4": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "5": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "6": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "7": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "8": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "9": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "10": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    }
+  },
+  "336": {
+    "0": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "1": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "2": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "3": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "4": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "5": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "6": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "7": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "8": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "9": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "10": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    }
+  },
+  "720": {
+    "0": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "1": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "2": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "3": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "4": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "5": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "6": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "7": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "8": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "9": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    },
+    "10": {
+      "val_mse": null,
+      "val_mae": null,
+      "status": "unavailable",
+      "source": "existing_npy_without_validation_metrics"
+    }
+  }
+}
