@@ -1,31 +1,19 @@
-# DVC cache (track only .dvc files, not this folder)
-.dvc/
-
-# Jupyter / IDE temp files
-.ipynb_checkpoints/
-.virtual_documents/
-.idea/
-.vscode/
-
-# Data & Generated Results (Large & Non-essential)
-*.log
-*.csv
-
-# Model weights / Binary files
+# Heavy raw predictions & model checkpoints
+*.npy
+*.npz
 *.pth
 *.pt
-*.h5
 *.ckpt
-*.pb
 
-# Python cache
+# Raw datasets & third-party TSLib repo
+data/
+Time-Series-Library-main/
+
+# Temporary evaluation, cache & notebook checkpoints
+**/evaluation_*/
+**/checkpoints/
 __pycache__/
 *.pyc
-*.pyo
+.ipynb_checkpoints/
 
-# Virtual Environment
-venv/
-.env
 
-#personal
-paper/
